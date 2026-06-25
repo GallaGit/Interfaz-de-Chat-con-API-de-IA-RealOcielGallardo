@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #051424;
+  --foreground: #f5f9ff;
+  --accent: #00e5ff;
+  --surface: #0a1f35;
+  --muted: #8ba3b8;
+  --glass: rgba(10, 31, 53, 0.72);
+  --shadow-floating: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: radial-gradient(
+      circle at top,
+      rgba(0, 229, 255, 0.08),
+      transparent 45%
+    ),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.glass-panel {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+}
+
+.shadow-floating {
+  box-shadow: var(--shadow-floating);
+}
